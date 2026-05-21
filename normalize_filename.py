@@ -16,16 +16,6 @@ def normalize_filenames(files):
         normalized_files.append(filename)
     return normalized_files
 
-
-#files = [
-#    "hero_idle_01.png",
-#    "hero_idle_02.png",
-#    "enemyBat.png",
-#    "enemy_slime.png",
-#    "ITEM_potion.png",
-#    "item_sword.PNG"
-#]
-
 path = r"C:\Users\7990589\Desktop\python-dev\sprites"
 
 files = os.listdir(path)
